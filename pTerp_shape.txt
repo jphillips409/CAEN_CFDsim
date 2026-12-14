@@ -1,0 +1,3 @@
+# Fitted using experimental lineshapes from the digitizer
+# Base	Amp	RiseT	PeakT	DecayT
+0	-6000	1.58869919	50	4.50469790
